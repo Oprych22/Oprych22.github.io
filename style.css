@@ -1,0 +1,59 @@
+@font-face { font-family: Cabin; src: url(fonts/cabin.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root {
+  --page: #fff; --graph: #E2EFD9; --line: #BBD3AC; --ink: #1F2A1C; --muted: #55634F; --paid: #1B5E3B; --fail: #B3261E;
+  --measure: 62ch; --gutter: clamp(1.25rem, 5vw, 6rem);
+}
+* { box-sizing: border-box; }
+html { font-size: 106.25%; }
+@media (min-width: 1600px) { html { font-size: 118%; } }
+@media (min-width: 1900px) { html { font-size: 128%; } }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1rem/1.55 Cabin, "Gill Sans", Calibri, sans-serif; }
+.wrap { width: min(100% - 2 * var(--gutter), 92rem); margin-inline: auto; }
+.measure { max-width: var(--measure); }
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.05; font-weight: 700; letter-spacing: -.015em; }
+h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; font-weight: 700; }
+h3 { font-size: 1.3rem; line-height: 1.25; }
+a { color: var(--paid); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--paid); outline-offset: 3px; }
+.top { display: flex; justify-content: space-between; align-items: start; gap: 1.5rem 3rem; padding-block: clamp(1.75rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem); }
+.lead { margin-top: .6rem; font-size: clamp(1.1rem, 1.6vw, 1.35rem); line-height: 1.4; max-width: 36ch; }
+nav { display: flex; gap: 1.5rem; padding-top: .7rem; font-weight: 600; }
+.sheet { background: var(--graph); padding-block: clamp(1.75rem, 3.5vw, 3rem); }
+.sheet .measure { margin-top: .5rem; }
+figure { margin-block: 1.25rem; }
+figcaption { color: var(--muted); font-size: .9rem; max-width: var(--measure); margin-top: .5rem; }
+.strong { font-weight: 700; font-size: 1.1rem; }
+svg { display: block; width: 100%; height: auto; font-family: inherit; }
+.tall { display: none; }
+.tick { stroke: var(--line); stroke-width: .6; } .major { stroke-width: 1.4; }
+.stop { stroke: var(--ink); stroke-width: 1.2; }
+.name { font-size: 19px; font-weight: 700; fill: var(--ink); }
+.time { font-size: 15px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+polyline { fill: none; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+.paid { stroke: var(--paid); } .paid-dot { fill: var(--paid); }
+.repeat { stroke: var(--fail); stroke-dasharray: 11 9; } .stopped { stroke: var(--fail); stroke-width: 5; stroke-linecap: round; fill: none; }
+.note { font-size: 17px; font-weight: 600; paint-order: stroke; stroke: var(--graph); stroke-width: 7px; stroke-linejoin: round; }
+.good { fill: var(--paid); } .bad { fill: var(--fail); }
+.work, .past { padding-block: clamp(2.5rem, 5vw, 4.5rem) 0; }
+article { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 3rem); align-items: start; margin-top: 1.75rem; }
+article + article { margin-top: clamp(2.25rem, 4vw, 3.5rem); grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+article + article .pic { order: 2; }
+.pic img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+article p { margin-top: .5rem; max-width: 46ch; }
+.links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; font-weight: 600; }
+.ai { margin-top: clamp(2rem, 4vw, 3rem); }
+dl { margin-top: 1.25rem; }
+dl div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding-block: .6rem; border-top: 1px solid var(--line); }
+dt { font-weight: 700; } dd { max-width: var(--measure); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; padding-block: clamp(2.5rem, 5vw, 4rem) 2rem; }
+.credit { font-size: .9rem; } .credit a { color: var(--muted); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 760px) {
+  .top { flex-direction: column; } nav { padding-top: 0; }
+  .wide { display: none; } .tall { display: block; }
+  .name, .note { font-size: 15px; } .time { font-size: 13px; }
+  article, article + article { grid-template-columns: 1fr; } article + article .pic { order: 0; }
+  dl div { grid-template-columns: 1fr; gap: 0; }
+}

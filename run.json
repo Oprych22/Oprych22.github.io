@@ -1,0 +1,6 @@
+{
+  "source": "dotnet-failure-labs, outbox lab, step relay-dies, run 2 of 3 on 2026-12-20; milliseconds after the API received the payment, from the OpenTelemetry trace",
+  "axis_ms": 900,
+  "first":  { "api": 0, "outbox": 2, "queue": 338, "sender": 340, "bank": 341 },
+  "second": { "queue": 845, "sender": 847 }
+}

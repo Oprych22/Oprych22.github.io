@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Oprych, senior C#/.NET engineer in London</title>
+<meta name="description" content="Senior C#/.NET engineer in London. Payments, distributed systems and applied AI, with projects you can run.">
+<link rel="canonical" href="https://oprych22.github.io/">
+<meta property="og:title" content="Michael Oprych, senior C#/.NET engineer in London">
+<meta property="og:description" content="Payments, distributed systems and applied AI, with projects you can run.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://oprych22.github.io/">
+<meta property="og:image" content="https://oprych22.github.io/img/motorway-signs.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cabin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <div>
+    <h1>Michael Oprych</h1>
+    <p class="lead">Senior C#/.NET engineer in London. I work on payments, distributed systems and applied AI.</p>
+  </div>
+  <nav aria-label="Profiles">
+    <a href="https://github.com/Oprych22">GitHub</a>
+    <a href="https://www.linkedin.com/in/michaeloprych">LinkedIn</a>
+  </nav>
+</header>
+
+<main>
+<section class="sheet" aria-labelledby="run">
+  <div class="wrap">
+    <h2 id="run">One payment, sent twice, paid once</h2>
+    <p class="measure">A real run of my outbox lab, drawn the way railways plotted their trains. The payment starts at the API and
+      has to reach the bank. I make the relay, the service that sends it on, fail at the
+      worst moment, so the payment goes out again.</p>
+    <figure>
+<!-- chart -->
+<svg class="wide" viewBox="0 0 1200 470" aria-hidden="true">
+<line class="tick major" x1="108.0" y1="34.0" x2="108.0" y2="414.0"/>
+<text class="time" x="108.0" y="446.0" text-anchor="middle">0 ms</text>
+<line class="tick" x1="166.9" y1="34.0" x2="166.9" y2="414.0"/>
+<line class="tick major" x1="225.8" y1="34.0" x2="225.8" y2="414.0"/>
+<text class="time" x="225.8" y="446.0" text-anchor="middle">100 ms</text>
+<line class="tick" x1="284.7" y1="34.0" x2="284.7" y2="414.0"/>
+<line class="tick major" x1="343.6" y1="34.0" x2="343.6" y2="414.0"/>
+<text class="time" x="343.6" y="446.0" text-anchor="middle">200 ms</text>
+<line class="tick" x1="402.4" y1="34.0" x2="402.4" y2="414.0"/>
+<line class="tick major" x1="461.3" y1="34.0" x2="461.3" y2="414.0"/>
+<text class="time" x="461.3" y="446.0" text-anchor="middle">300 ms</text>
+<line class="tick" x1="520.2" y1="34.0" x2="520.2" y2="414.0"/>
+<line class="tick major" x1="579.1" y1="34.0" x2="579.1" y2="414.0"/>
+<text class="time" x="579.1" y="446.0" text-anchor="middle">400 ms</text>
+<line class="tick" x1="638.0" y1="34.0" x2="638.0" y2="414.0"/>
+<line class="tick major" x1="696.9" y1="34.0" x2="696.9" y2="414.0"/>
+<text class="time" x="696.9" y="446.0" text-anchor="middle">500 ms</text>
+<line class="tick" x1="755.8" y1="34.0" x2="755.8" y2="414.0"/>
+<line class="tick major" x1="814.7" y1="34.0" x2="814.7" y2="414.0"/>
+<text class="time" x="814.7" y="446.0" text-anchor="middle">600 ms</text>
+<line class="tick" x1="873.6" y1="34.0" x2="873.6" y2="414.0"/>
+<line class="tick major" x1="932.4" y1="34.0" x2="932.4" y2="414.0"/>
+<text class="time" x="932.4" y="446.0" text-anchor="middle">700 ms</text>
+<line class="tick" x1="991.3" y1="34.0" x2="991.3" y2="414.0"/>
+<line class="tick major" x1="1050.2" y1="34.0" x2="1050.2" y2="414.0"/>
+<text class="time" x="1050.2" y="446.0" text-anchor="middle">800 ms</text>
+<line class="tick" x1="1109.1" y1="34.0" x2="1109.1" y2="414.0"/>
+<line class="tick major" x1="1168.0" y1="34.0" x2="1168.0" y2="414.0"/>
+<text class="time" x="1168.0" y="446.0" text-anchor="middle">900 ms</text>
+<line class="stop" x1="108.0" y1="34.0" x2="1168.0" y2="34.0"/>
+<text class="name" x="92.0" y="40.0" text-anchor="end">API</text>
+<line class="stop" x1="108.0" y1="129.0" x2="1168.0" y2="129.0"/>
+<text class="name" x="92.0" y="135.0" text-anchor="end">Outbox</text>
+<line class="stop" x1="108.0" y1="224.0" x2="1168.0" y2="224.0"/>
+<text class="name" x="92.0" y="230.0" text-anchor="end">Queue</text>
+<line class="stop" x1="108.0" y1="319.0" x2="1168.0" y2="319.0"/>
+<text class="name" x="92.0" y="325.0" text-anchor="end">Sender</text>
+<line class="stop" x1="108.0" y1="414.0" x2="1168.0" y2="414.0"/>
+<text class="name" x="92.0" y="420.0" text-anchor="end">Bank</text>
+<polyline class="repeat" points="506.1,129.0 1103.2,129.0 1103.2,224.0 1105.6,319.0"/><polyline class="paid" points="108.0,34.0 110.4,129.0 506.1,129.0 506.1,224.0 508.4,319.0 509.6,414.0"/>
+<circle class="paid-dot" cx="509.6" cy="414.0" r="8"/>
+<path class="stopped" d="M1097.6 311.0l16 16m0 -16l-16 16"/>
+<text class="note bad" x="522.1" y="97.0" text-anchor="start"><tspan x="522.1" dy="0">338 ms: the relay sends it, then fails</tspan><tspan x="522.1" dy="21">before it can record that</tspan></text>
+<text class="note good" x="527.6" y="400.0" text-anchor="start"><tspan x="527.6" dy="0">341 ms: the bank pays</tspan></text>
+<text class="note bad" x="1087.6" y="287.0" text-anchor="end"><tspan x="1087.6" dy="0">847 ms: the repeat arrives.</tspan><tspan x="1087.6" dy="21">Already paid, so it stops here</tspan></text>
+</svg>
+<svg class="tall" viewBox="0 0 360 640" aria-hidden="true">
+<line class="tick major" x1="48.0" y1="44.0" x2="326.0" y2="44.0"/>
+<text class="time" x="36.0" y="48.0" text-anchor="end">0 ms</text>
+<line class="tick" x1="48.0" y1="76.0" x2="326.0" y2="76.0"/>
+<line class="tick major" x1="48.0" y1="108.0" x2="326.0" y2="108.0"/>
+<line class="tick" x1="48.0" y1="140.0" x2="326.0" y2="140.0"/>
+<line class="tick major" x1="48.0" y1="172.0" x2="326.0" y2="172.0"/>
+<text class="time" x="36.0" y="176.0" text-anchor="end">200</text>
+<line class="tick" x1="48.0" y1="204.0" x2="326.0" y2="204.0"/>
+<line class="tick major" x1="48.0" y1="236.0" x2="326.0" y2="236.0"/>
+<line class="tick" x1="48.0" y1="268.0" x2="326.0" y2="268.0"/>
+<line class="tick major" x1="48.0" y1="300.0" x2="326.0" y2="300.0"/>
+<text class="time" x="36.0" y="304.0" text-anchor="end">400</text>
+<line class="tick" x1="48.0" y1="332.0" x2="326.0" y2="332.0"/>
+<line class="tick major" x1="48.0" y1="364.0" x2="326.0" y2="364.0"/>
+<line class="tick" x1="48.0" y1="396.0" x2="326.0" y2="396.0"/>
+<line class="tick major" x1="48.0" y1="428.0" x2="326.0" y2="428.0"/>
+<text class="time" x="36.0" y="432.0" text-anchor="end">600</text>
+<line class="tick" x1="48.0" y1="460.0" x2="326.0" y2="460.0"/>
+<line class="tick major" x1="48.0" y1="492.0" x2="326.0" y2="492.0"/>
+<line class="tick" x1="48.0" y1="524.0" x2="326.0" y2="524.0"/>
+<line class="tick major" x1="48.0" y1="556.0" x2="326.0" y2="556.0"/>
+<text class="time" x="36.0" y="560.0" text-anchor="end">800</text>
+<line class="tick" x1="48.0" y1="588.0" x2="326.0" y2="588.0"/>
+<line class="tick major" x1="48.0" y1="620.0" x2="326.0" y2="620.0"/>
+<line class="stop" x1="48.0" y1="44.0" x2="48.0" y2="620.0"/>
+<text class="name" x="48.0" y="24.0" text-anchor="middle">API</text>
+<line class="stop" x1="117.5" y1="44.0" x2="117.5" y2="620.0"/>
+<text class="name" x="117.5" y="24.0" text-anchor="middle">Outbox</text>
+<line class="stop" x1="187.0" y1="44.0" x2="187.0" y2="620.0"/>
+<text class="name" x="187.0" y="24.0" text-anchor="middle">Queue</text>
+<line class="stop" x1="256.5" y1="44.0" x2="256.5" y2="620.0"/>
+<text class="name" x="256.5" y="24.0" text-anchor="middle">Sender</text>
+<line class="stop" x1="326.0" y1="44.0" x2="326.0" y2="620.0"/>
+<text class="name" x="326.0" y="24.0" text-anchor="middle">Bank</text>
+<polyline class="repeat" points="117.5,260.3 117.5,584.8 187.0,584.8 256.5,586.1"/><polyline class="paid" points="48.0,44.0 117.5,45.3 117.5,260.3 187.0,260.3 256.5,261.6 326.0,262.2"/>
+<circle class="paid-dot" cx="326.0" cy="262.2" r="8"/>
+<path class="stopped" d="M248.5 578.1l16 16m0 -16l-16 16"/>
+<text class="note good" x="326.0" y="292.2" text-anchor="end"><tspan x="326.0" dy="0">The bank pays</tspan></text>
+<text class="note bad" x="131.5" y="322.3" text-anchor="start"><tspan x="131.5" dy="0">The relay sent it, then failed</tspan><tspan x="131.5" dy="21">before recording that</tspan></text>
+<text class="note bad" x="260.5" y="524.1" text-anchor="end"><tspan x="260.5" dy="0">The repeat arrives.</tspan><tspan x="260.5" dy="21">Already paid: it stops</tspan></text>
+</svg>
+<!-- /chart -->
+      <figcaption>Recorded on 20 December 2026. Flat stretches are the payment waiting in the outbox for the next check, every 500 ms.
+        <span class="sr">The API took the payment at 0 ms. The relay sent it to the queue at 338 ms and failed before recording that.
+        The sender received it at 340 ms and the bank paid at 341 ms. The relay sent it again at 845 ms. The sender received the
+        repeat at 847 ms, saw that it was already paid, and stopped it.</span></figcaption>
+    </figure>
+    <p><a class="strong" href="https://github.com/Oprych22/dotnet-failure-labs">Run it yourself: .NET failure labs</a></p>
+  </div>
+</section>
+
+<section class="wrap work" aria-labelledby="work">
+  <h2 id="work">Other work</h2>
+  <article>
+    <a class="pic" href="https://signs.bromputers.co.uk"><img src="img/motorway-signs.jpg" width="1920" height="1200" alt="Map of England's motorways with live sign messages and a list of hold-ups"></a>
+    <div>
+      <h3>Motorway signs</h3>
+      <p>A live map of what England's motorway signs say, with closures, floods and the past hours to play back. TypeScript on AWS,
+        with staging, gated releases, alarms and a runbook.</p>
+      <p class="links"><a href="https://signs.bromputers.co.uk">Open the map</a> <a href="https://github.com/Oprych22/motorway-signs-map">Read the code</a></p>
+    </div>
+  </article>
+  <article>
+    <a class="pic" href="https://github.com/Oprych22/b2b-ordering-portal"><img src="img/price-book.png" width="1920" height="1200" alt="Trade price book showing a buyer's own prices, stock and filters"></a>
+    <div>
+      <h3>B2B ordering portal</h3>
+      <p>Trade buyers order on account at their own prices. The tests sign in as two buyers and check that neither ever sees the
+        other's. A proof of concept in C#, EF Core and PostgreSQL, with invented companies.</p>
+      <p class="links"><a href="https://github.com/Oprych22/b2b-ordering-portal">Read the code</a></p>
+    </div>
+  </article>
+  <p class="measure ai">I build these with Claude Code, which writes most of the code. I choose the problems, make the design decisions
+    and check the results. Each project says how.</p>
+</section>
+
+<section class="wrap past" aria-labelledby="past">
+  <h2 id="past">Where I've worked</h2>
+  <dl>
+    <div><dt>Visa</dt><dd>Senior Software Engineer, 2021 to 2026. Configuration platform for card issuer processing.</dd></div>
+    <div><dt>Mercuria</dt><dd>Software Developer, 2017 to 2020. Trading data tools and services for an energy trading company.</dd></div>
+    <div><dt>Innovez</dt><dd>.NET Developer, 2013 to 2017. Low-latency energy trading and risk systems.</dd></div>
+    <div><dt>Atkins</dt><dd>Graduate Engineer, 2012 to 2013. Internal web apps and reporting.</dd></div>
+    <div><dt>IBM</dt><dd>Test infrastructure developer, 2010 to 2011. Distributed test systems for CICS.</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>The best way to reach me is <a href="https://www.linkedin.com/in/michaeloprych">LinkedIn</a>.</p>
+  <p class="credit"><a href="https://bromputers.co.uk/">Website built and run by Bromputers</a></p>
+</footer>
+</body>
+</html>
